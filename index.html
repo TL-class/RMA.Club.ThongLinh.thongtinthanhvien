@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách Thành viên - RMA CLUB THPT Thống Linh</title>
+  <meta name="description" content="RMA CLUB - Câu lạc bộ Robot & Toán học Ứng dụng tại THPT Thống Linh. Danh sách thành viên và hồ sơ hoạt động qua các nhiệm kỳ.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="rma-topbar">Câu lạc bộ Robot &amp; Toán học Ứng dụng - THPT Thống Linh &nbsp;·&nbsp; rmathonglinh@gmail.com</div>
+<header class="rma-site-header">
+  <div class="rma-header-inner">
+    <a class="rma-logo" href="index.html">RMA CLUB <span class="rma-logo-badge">TL</span></a>
+    <button class="rma-menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    <nav class="rma-nav" aria-label="Menu chính">
+      <a href="https://tl-class.github.io/RMA.Club.ThongLinh/index.html">Trang chủ</a>
+      <a href="https://tl-class.github.io/RMA.Club.ThongLinh/thongtin.html" class="active">Thông tin</a>
+      <a href="https://tl-class.github.io/RMA.Club.ThongLinh/danh-sach-hoat-dong.html">Hoạt động</a>
+      <a href="https://tl-class.github.io/RMA.Club.ThongLinh/duan.html">Dự án</a>
+      <a href="https://tl-class.github.io/RMA.Club.ThongLinh/thamgia.html">Tham gia</a>
+      <a href="https://tl-class.github.io/RMA.Club.ThongLinh/phan-biet-nam.html">Phân biệt nấm</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO BANNER -->
+<section class="hero">
+  <div class="hero-card">
+    <div class="hero-icon">
+      <i class="fas fa-users"></i>
+    </div>
+    <div class="hero-text">
+      <h1>Các nhóm thuộc CLB &amp; Thành viên</h1>
+      <p>Phát triển ứng dụng, xây dựng website và các dự án lập trình, robotics có tính ứng dụng thực tiễn cao — từ web tools đến phần mềm hỗ trợ học tập.</p>
+      <div class="hero-tags">
+        <span class="hero-tag"><i class="fas fa-code"></i> Lập trình</span>
+        <span class="hero-tag"><i class="fas fa-globe"></i> Web Dev</span>
+        <span class="hero-tag"><i class="fas fa-robot"></i> Ứng dụng AI</span>
+        <span class="hero-tag"><i class="fas fa-flask"></i> R&amp;D</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLUB TEAMS -->
+<h2 class="section-title" id="club-teams">Club teams (Nhấn để lọc thành viên theo ban)</h2>
+<section class="container">
+  <div class="team-grid">
+    <div class="team-card" data-team-filter="phan-mem">
+      <div>
+        <div class="icon"><i class="fas fa-code"></i></div>
+        <h3>Kĩ thuật phần mềm</h3>
+        <p>Phát triển ứng dụng, lập trình và các dự án phần mềm của CLB.</p>
+      </div>
+      <span class="btn-view">Lọc thành viên <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="team-card" data-team-filter="phan-cung">
+      <div>
+        <div class="icon"><i class="fas fa-microchip"></i></div>
+        <h3>Kĩ thuật phần cứng</h3>
+        <p>Chế tạo, sửa chữa robot và thiết kế mạch điện tử.</p>
+      </div>
+      <span class="btn-view">Lọc thành viên <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="team-card" data-team-filter="stem">
+      <div>
+        <div class="icon"><i class="fas fa-flask"></i></div>
+        <h3>Khoa học STEM</h3>
+        <p>Workshop và nghiên cứu khoa học, thí nghiệm sáng tạo.</p>
+      </div>
+      <span class="btn-view">Lọc thành viên <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="team-card" data-team-filter="truyen-thong">
+      <div>
+        <div class="icon"><i class="fas fa-camera-retro"></i></div>
+        <h3>Truyền thông hình ảnh</h3>
+        <p>Quay phim, chụp ảnh, dựng video và truyền thông các hoạt động CLB.</p>
+      </div>
+      <span class="btn-view">Lọc thành viên <i class="fas fa-arrow-right"></i></span>
+    </div>
+  </div>
+</section>
+
+<!-- TABS & SEARCH CONTROLS -->
+<div class="controls-bar">
+  <div class="tabs-group">
+    <button class="tab-btn active" data-target="tab2026">2026–2027</button>
+    <button class="tab-btn" data-target="tab2025">2025–2026</button>
+    <button class="tab-btn" data-target="tab2024">2024–2025</button>
+    <button class="tab-btn" data-target="tab2023">2023–2024</button>
+  </div>
+
+  <div class="search-filter-box">
+    <div class="search-input-wrap">
+      <i class="fas fa-search"></i>
+      <input type="text" id="memberSearchInput" placeholder="Tìm theo tên, lớp, ID hoặc chức vụ...">
+    </div>
+  </div>
+</div>
+
+<!-- MEMBERS PANELS -->
+<section class="members-panel-wrap">
+  
+  <div id="tab2026" class="year-panel" style="display:block;">
+    <div class="members-panel">
+      <div class="panel-header">
+        <h2>DS HOẠT ĐỘNG THÀNH VIÊN RMA 2026 - 2027</h2>
+        <p>Nhấn vào thẻ bất kỳ thành viên nào để mở trang hồ sơ riêng chi tiết (24 thành viên)</p>
+      </div>
+      <div class="members-grid">
+        
+        <a href="members/tran-tuan-kiet.html" class="member-card theme-blue"
+           data-name="TRẦN TUẤN KIỆT"
+           data-role="CHỦ NHIỆM"
+           data-class="A6K20"
+           data-id="002002012"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-blue">TTK</div>
+              <div class="member-meta">
+                <div class="member-name">TRẦN TUẤN KIỆT</div>
+                <div class="member-sub">ID: 002002012 &bull; Khóa: A6K20</div>
+              </div>
+            </div>
+            <div class="role-badge badge-green">CHỦ NHIỆM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-thi-thuy-duong.html" class="member-card theme-amber"
+           data-name="NGUYỄN THỊ THÙY DƯƠNG"
+           data-role="PHÓ CHỦ NHIỆM"
+           data-class="A6K20"
+           data-id="123123010"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-amber">NTD</div>
+              <div class="member-meta">
+                <div class="member-name">NGUYỄN THỊ THÙY DƯƠNG</div>
+                <div class="member-sub">ID: 123123010 &bull; Khóa: A6K20</div>
+              </div>
+            </div>
+            <div class="role-badge badge-amber">PHÓ CHỦ NHIỆM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-phuc-huu.html" class="member-card theme-sky"
+           data-name="LÊ PHÚC HỮU"
+           data-role="TỔ TRƯỞNG ROBOT"
+           data-class="A3K21"
+           data-id="002002010"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-sky">LPH</div>
+              <div class="member-meta">
+                <div class="member-name">LÊ PHÚC HỮU</div>
+                <div class="member-sub">ID: 002002010 &bull; Khóa: A3K21</div>
+              </div>
+            </div>
+            <div class="role-badge badge-sky">TỔ TRƯỞNG ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/luu-tan-trong.html" class="member-card theme-emerald"
+           data-name="LƯU TẤN TRỌNG"
+           data-role="TỔ TRƯỞNG LẬP TRÌNH"
+           data-class="A6K21"
+           data-id="112233004"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-emerald">LTT</div>
+              <div class="member-meta">
+                <div class="member-name">LƯU TẤN TRỌNG</div>
+                <div class="member-sub">ID: 112233004 &bull; Khóa: A6K21</div>
+              </div>
+            </div>
+            <div class="role-badge badge-green">TỔ TRƯỞNG LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-thi-ngoc-qui.html" class="member-card theme-orange"
+           data-name="NGUYỄN THỊ NGỌC QUÍ"
+           data-role="TỔ TRƯỞNG TTHA"
+           data-class="A6K20"
+           data-id="Đang cập nhật"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-orange">NTQ</div>
+              <div class="member-meta">
+                <div class="member-name">NGUYỄN THỊ NGỌC QUÍ</div>
+                <div class="member-sub">ID: — &bull; Khóa: A6K20</div>
+              </div>
+            </div>
+            <div class="role-badge badge-amber">TỔ TRƯỞNG TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-vy-kha.html" class="member-card "
+           data-name="NGUYỄN VỸ KHA"
+           data-role="LẬP TRÌNH"
+           data-class="A10K22"
+           data-id="Đang cập nhật"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN VỸ KHA</div>
+              <div class="member-sub">ID: — &bull; A10K22</div>
+            </div>
+            <div class="role-badge badge-green">LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/vu-hoang-ngoc-kim.html" class="member-card "
+           data-name="VŨ HOÀNG NGỌC KIM"
+           data-role="LẬP TRÌNH"
+           data-class="A8K20"
+           data-id="Đang cập nhật"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">VŨ HOÀNG NGỌC KIM</div>
+              <div class="member-sub">ID: — &bull; A8K20</div>
+            </div>
+            <div class="role-badge badge-green">LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-huu-an.html" class="member-card "
+           data-name="LÊ HỮU ÂN"
+           data-role="LẬP TRÌNH"
+           data-class="A1K21"
+           data-id="100101006"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ HỮU ÂN</div>
+              <div class="member-sub">ID: 100101006 &bull; A1K21</div>
+            </div>
+            <div class="role-badge badge-green">LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-tuan-khang.html" class="member-card "
+           data-name="NGUYỄN TUẤN KHANG"
+           data-role="ROBOT"
+           data-class="A7K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN TUẤN KHANG</div>
+              <div class="member-sub">ID: — &bull; A7K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-gia-phat.html" class="member-card "
+           data-name="NGUYỄN GIA PHÁT"
+           data-role="ROBOT"
+           data-class="A10K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN GIA PHÁT</div>
+              <div class="member-sub">ID: — &bull; A10K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-minh-dat.html" class="member-card "
+           data-name="LÊ MINH ĐẠT"
+           data-role="ROBOT"
+           data-class="A7K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ MINH ĐẠT</div>
+              <div class="member-sub">ID: — &bull; A7K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/dinh-minh-thai.html" class="member-card "
+           data-name="ĐINH MINH THÁI"
+           data-role="ROBOT"
+           data-class="A10K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">ĐINH MINH THÁI</div>
+              <div class="member-sub">ID: — &bull; A10K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-chi-khang.html" class="member-card "
+           data-name="LÊ CHÍ KHANG"
+           data-role="ROBOT"
+           data-class="A10K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ CHÍ KHANG</div>
+              <div class="member-sub">ID: — &bull; A10K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-tan-truong.html" class="member-card "
+           data-name="LÊ TẤN TRƯỜNG"
+           data-role="ROBOT"
+           data-class="A9K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ TẤN TRƯỜNG</div>
+              <div class="member-sub">ID: — &bull; A9K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/vo-chi-hiep.html" class="member-card "
+           data-name="VÕ CHÍ HIỆP"
+           data-role="ROBOT"
+           data-class="A6K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">VÕ CHÍ HIỆP</div>
+              <div class="member-sub">ID: — &bull; A6K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/pham-anh-kiet.html" class="member-card "
+           data-name="PHẠM ANH KIỆT"
+           data-role="ROBOT"
+           data-class="A7K22"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">PHẠM ANH KIỆT</div>
+              <div class="member-sub">ID: — &bull; A7K22</div>
+            </div>
+            <div class="role-badge badge-sky">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/ho-thi-que-tran.html" class="member-card "
+           data-name="HỒ THỊ QUẾ TRÂN"
+           data-role="TTHA"
+           data-class="A3K21"
+           data-id="004004013"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">HỒ THỊ QUẾ TRÂN</div>
+              <div class="member-sub">ID: 004004013 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-minh-hao.html" class="member-card "
+           data-name="NGUYỄN MINH HÀO"
+           data-role="TTHA"
+           data-class="A3K21"
+           data-id="004004015"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN MINH HÀO</div>
+              <div class="member-sub">ID: 004004015 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-thi-nhi.html" class="member-card "
+           data-name="NGUYỄN THỊ NHI"
+           data-role="TTHA"
+           data-class="A10K22"
+           data-id="Đang cập nhật"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN THỊ NHI</div>
+              <div class="member-sub">ID: — &bull; A10K22</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-thi-thu-nen.html" class="member-card "
+           data-name="TRẦN THỊ THU NÊN"
+           data-role="STEM"
+           data-class="A7K22"
+           data-id="Đang cập nhật"
+           data-team="stem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN THỊ THU NÊN</div>
+              <div class="member-sub">ID: — &bull; A7K22</div>
+            </div>
+            <div class="role-badge badge-amber">STEM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-thi-ngoc-duyen.html" class="member-card "
+           data-name="TRẦN THỊ NGỌC DUYÊN"
+           data-role="STEM"
+           data-class="A5K22"
+           data-id="Đang cập nhật"
+           data-team="stem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN THỊ NGỌC DUYÊN</div>
+              <div class="member-sub">ID: — &bull; A5K22</div>
+            </div>
+            <div class="role-badge badge-amber">STEM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-hoang-phuong-nghi.html" class="member-card "
+           data-name="NGUYỄN HOÀNG PHƯƠNG NGHI"
+           data-role="STEAM"
+           data-class="A5K22"
+           data-id="Đang cập nhật"
+           data-team="stem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN HOÀNG PHƯƠNG NGHI</div>
+              <div class="member-sub">ID: — &bull; A5K22</div>
+            </div>
+            <div class="role-badge badge-amber">STEAM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/truong-ngoc-anh.html" class="member-card "
+           data-name="TRƯƠNG NGỌC ÁNH"
+           data-role="STEAM"
+           data-class="A5K22"
+           data-id="Đang cập nhật"
+           data-team="stem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRƯƠNG NGỌC ÁNH</div>
+              <div class="member-sub">ID: — &bull; A5K22</div>
+            </div>
+            <div class="role-badge badge-amber">STEAM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/bui-thi-phuong-linh.html" class="member-card "
+           data-name="BÙI THỊ PHƯƠNG LINH"
+           data-role="STEAM"
+           data-class="A7K22"
+           data-id="Đang cập nhật"
+           data-team="stem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">BÙI THỊ PHƯƠNG LINH</div>
+              <div class="member-sub">ID: — &bull; A7K22</div>
+            </div>
+            <div class="role-badge badge-amber">STEAM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+      <p class="empty-filter-msg" style="display:none; text-align:center; padding:30px; color:var(--text-sub);">
+        Không tìm thấy thành viên phù hợp với bộ lọc hiện tại.
+      </p>
+    </div>
+  </div>
+  <div id="tab2025" class="year-panel" style="display:none;">
+    <div class="members-panel">
+      <div class="panel-header">
+        <h2>DS HOẠT ĐỘNG THÀNH VIÊN RMA 2025 - 2026</h2>
+        <p>Nhấn vào thẻ bất kỳ thành viên nào để mở trang hồ sơ riêng chi tiết (16 thành viên)</p>
+      </div>
+      <div class="members-grid">
+        
+        <a href="members/pham-trong-bang.html" class="member-card theme-blue"
+           data-name="PHẠM TRỌNG BẰNG"
+           data-role="CHỦ NHIỆM"
+           data-class="A4K19"
+           data-id="112255001"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-blue">PTB</div>
+              <div class="member-meta">
+                <div class="member-name">PHẠM TRỌNG BẰNG</div>
+                <div class="member-sub">ID: 112255001 &bull; Khóa: A4K19</div>
+              </div>
+            </div>
+            <div class="role-badge badge-green">CHỦ NHIỆM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/phan-xuan-hieu.html" class="member-card theme-amber"
+           data-name="PHAN XUÂN HIẾU"
+           data-role="TỔ TRƯỞNG ROBOT"
+           data-class="A4K19"
+           data-id="112233002"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-amber">PXH</div>
+              <div class="member-meta">
+                <div class="member-name">PHAN XUÂN HIẾU</div>
+                <div class="member-sub">ID: 112233002 &bull; Khóa: A4K19</div>
+              </div>
+            </div>
+            <div class="role-badge badge-amber">TỔ TRƯỞNG ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-dinh-chi-thien.html" class="member-card theme-sky"
+           data-name="NGUYỄN ĐINH CHÍ THIỆN"
+           data-role="TỔ TRƯỞNG STEAM"
+           data-class="A7K19"
+           data-id="112233003"
+           data-team="stem">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-sky">NCT</div>
+              <div class="member-meta">
+                <div class="member-name">NGUYỄN ĐINH CHÍ THIỆN</div>
+                <div class="member-sub">ID: 112233003 &bull; Khóa: A7K19</div>
+              </div>
+            </div>
+            <div class="role-badge badge-sky">TỔ TRƯỞNG STEAM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/luu-tan-trong.html" class="member-card theme-emerald"
+           data-name="LƯU TẤN TRỌNG"
+           data-role="TỔ TRƯỞNG LẬP TRÌNH"
+           data-class="A6K21"
+           data-id="112233004"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-top">
+              <div class="avatar-box avatar-emerald">LTT</div>
+              <div class="member-meta">
+                <div class="member-name">LƯU TẤN TRỌNG</div>
+                <div class="member-sub">ID: 112233004 &bull; Khóa: A6K21</div>
+              </div>
+            </div>
+            <div class="role-badge badge-green">TỔ TRƯỞNG LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-thi-thuy-duong.html" class="member-card "
+           data-name="NGUYỄN THỊ THÙY DƯƠNG"
+           data-role="LẬP TRÌNH – STEAM – ROBOT"
+           data-class="A6K20"
+           data-id="123123010"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN THỊ THÙY DƯƠNG</div>
+              <div class="member-sub">ID: 123123010 &bull; A6K20</div>
+            </div>
+            <div class="role-badge badge-green">LẬP TRÌNH – STEAM – ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-huu-an.html" class="member-card "
+           data-name="LÊ HỮU ÂN"
+           data-role="LẬP TRÌNH"
+           data-class="A1K21"
+           data-id="100101006"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ HỮU ÂN</div>
+              <div class="member-sub">ID: 100101006 &bull; A1K21</div>
+            </div>
+            <div class="role-badge badge-green">LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/dang-minh-tu.html" class="member-card "
+           data-name="ĐẶNG MINH TÚ"
+           data-role="LẬP TRÌNH"
+           data-class="A4K21"
+           data-id="100101007"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">ĐẶNG MINH TÚ</div>
+              <div class="member-sub">ID: 100101007 &bull; A4K21</div>
+            </div>
+            <div class="role-badge badge-green">LẬP TRÌNH</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-hoang-thanh.html" class="member-card "
+           data-name="NGUYỄN HOÀNG THÀNH"
+           data-role="LẬP TRÌNH - STEAM"
+           data-class="A3K21"
+           data-id="103103008"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN HOÀNG THÀNH</div>
+              <div class="member-sub">ID: 103103008 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-sky">LẬP TRÌNH - STEAM</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-nguyen-yen-nhi.html" class="member-card "
+           data-name="LÊ NGUYỄN YẾN NHI"
+           data-role="LẬP TRÌNH – STEAM – ROBOT"
+           data-class="A1K21"
+           data-id="123123009"
+           data-team="phan-mem">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ NGUYỄN YẾN NHI</div>
+              <div class="member-sub">ID: 123123009 &bull; A1K21</div>
+            </div>
+            <div class="role-badge badge-sky">LẬP TRÌNH – STEAM – ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-phuc-huu.html" class="member-card "
+           data-name="LÊ PHÚC HỮU"
+           data-role="ROBOT"
+           data-class="A3K21"
+           data-id="002002010"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ PHÚC HỮU</div>
+              <div class="member-sub">ID: 002002010 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-amber">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-van-ken.html" class="member-card "
+           data-name="LÊ VĂN KEN"
+           data-role="ROBOT - TTHA"
+           data-class="A3K21"
+           data-id="024024011"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ VĂN KEN</div>
+              <div class="member-sub">ID: 024024011 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-amber">ROBOT - TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-tuan-kiet.html" class="member-card "
+           data-name="TRẦN TUẤN KIỆT"
+           data-role="ROBOT"
+           data-class="A6K20"
+           data-id="002002012"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN TUẤN KIỆT</div>
+              <div class="member-sub">ID: 002002012 &bull; A6K20</div>
+            </div>
+            <div class="role-badge badge-amber">ROBOT</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/ho-thi-que-tran.html" class="member-card "
+           data-name="HỒ THỊ QUẾ TRÂN"
+           data-role="TTHA"
+           data-class="A3K21"
+           data-id="004004013"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">HỒ THỊ QUẾ TRÂN</div>
+              <div class="member-sub">ID: 004004013 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/duong-thi-kim-ngan.html" class="member-card "
+           data-name="DƯƠNG THỊ KIM NGÂN"
+           data-role="TTHA"
+           data-class="A1K21"
+           data-id="004004014"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">DƯƠNG THỊ KIM NGÂN</div>
+              <div class="member-sub">ID: 004004014 &bull; A1K21</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-minh-hao.html" class="member-card "
+           data-name="NGUYỄN MINH HÀO"
+           data-role="TTHA"
+           data-class="A3K21"
+           data-id="004004015"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN MINH HÀO</div>
+              <div class="member-sub">ID: 004004015 &bull; A3K21</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-thi-mong-truyen.html" class="member-card "
+           data-name="NGUYỄN THỊ MỘNG TRUYỀN"
+           data-role="TTHA"
+           data-class="A1K21"
+           data-id="004004016"
+           data-team="truyen-thong">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN THỊ MỘNG TRUYỀN</div>
+              <div class="member-sub">ID: 004004016 &bull; A1K21</div>
+            </div>
+            <div class="role-badge badge-amber">TTHA</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+      <p class="empty-filter-msg" style="display:none; text-align:center; padding:30px; color:var(--text-sub);">
+        Không tìm thấy thành viên phù hợp với bộ lọc hiện tại.
+      </p>
+    </div>
+  </div>
+  <div id="tab2024" class="year-panel" style="display:none;">
+    <div class="members-panel">
+      <div class="panel-header">
+        <h2>DS HOẠT ĐỘNG THÀNH VIÊN RMA 2024 - 2025</h2>
+        <p>Nhấn vào thẻ bất kỳ thành viên nào để mở trang hồ sơ riêng chi tiết (15 thành viên)</p>
+      </div>
+      <div class="members-grid">
+        
+        <a href="members/nguyen-tran-quoc-quang.html" class="member-card "
+           data-name="NGUYỄN TRẦN QUỐC QUANG"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A1K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN TRẦN QUỐC QUANG</div>
+              <div class="member-sub">ID: — &bull; A1K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-van-tinh.html" class="member-card "
+           data-name="NGUYỄN VĂN TÌNH"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A2K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN VĂN TÌNH</div>
+              <div class="member-sub">ID: — &bull; A2K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-thanh-quoc-khanh.html" class="member-card "
+           data-name="TRẦN THANH QUỐC KHÁNH"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A1K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN THANH QUỐC KHÁNH</div>
+              <div class="member-sub">ID: — &bull; A1K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/le-quoc-khanh.html" class="member-card "
+           data-name="LÊ QUỐC KHÁNH"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A6K19"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">LÊ QUỐC KHÁNH</div>
+              <div class="member-sub">ID: — &bull; A6K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/duong-khanh-duy.html" class="member-card "
+           data-name="DƯƠNG KHANH DUY"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A2K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">DƯƠNG KHANH DUY</div>
+              <div class="member-sub">ID: — &bull; A2K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-duc-huy.html" class="member-card "
+           data-name="NGUYỄN ĐỨC HUY"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A1K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN ĐỨC HUY</div>
+              <div class="member-sub">ID: — &bull; A1K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-huu-tinh.html" class="member-card "
+           data-name="TRẦN HỮU TÌNH"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A1K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN HỮU TÌNH</div>
+              <div class="member-sub">ID: — &bull; A1K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/pham-trong-bang.html" class="member-card "
+           data-name="PHẠM TRỌNG BẰNG"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A4K19"
+           data-id="112255001"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">PHẠM TRỌNG BẰNG</div>
+              <div class="member-sub">ID: 112255001 &bull; A4K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-van-nho.html" class="member-card "
+           data-name="NGUYỄN VĂN NHỜ"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A4K19"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN VĂN NHỜ</div>
+              <div class="member-sub">ID: — &bull; A4K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/phan-xuan-hieu.html" class="member-card "
+           data-name="PHAN XUÂN HIẾU"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A4K19"
+           data-id="112233002"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">PHAN XUÂN HIẾU</div>
+              <div class="member-sub">ID: 112233002 &bull; A4K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/dang-quoc-thinh.html" class="member-card "
+           data-name="ĐẶNG QUỐC THỊNH"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A4K19"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">ĐẶNG QUỐC THỊNH</div>
+              <div class="member-sub">ID: — &bull; A4K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-tuan-kiet.html" class="member-card "
+           data-name="TRẦN TUẤN KIỆT"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A6K20"
+           data-id="002002012"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN TUẤN KIỆT</div>
+              <div class="member-sub">ID: 002002012 &bull; A6K20</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/tran-minh-nhut.html" class="member-card "
+           data-name="TRẦN MINH NHỰT"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A3K19"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">TRẦN MINH NHỰT</div>
+              <div class="member-sub">ID: — &bull; A3K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/duong-quoc-anh.html" class="member-card "
+           data-name="DƯƠNG QUỐC ANH"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A3K19"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">DƯƠNG QUỐC ANH</div>
+              <div class="member-sub">ID: — &bull; A3K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/dinh-thanh-trung.html" class="member-card "
+           data-name="ĐINH THÀNH TRUNG"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A3K19"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">ĐINH THÀNH TRUNG</div>
+              <div class="member-sub">ID: — &bull; A3K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+      <p class="empty-filter-msg" style="display:none; text-align:center; padding:30px; color:var(--text-sub);">
+        Không tìm thấy thành viên phù hợp với bộ lọc hiện tại.
+      </p>
+    </div>
+  </div>
+  <div id="tab2023" class="year-panel" style="display:none;">
+    <div class="members-panel">
+      <div class="panel-header">
+        <h2>DS HOẠT ĐỘNG THÀNH VIÊN RMA 2023 - 2024</h2>
+        <p>Nhấn vào thẻ bất kỳ thành viên nào để mở trang hồ sơ riêng chi tiết (2 thành viên)</p>
+      </div>
+      <div class="members-grid">
+        
+        <a href="members/pham-trong-bang.html" class="member-card "
+           data-name="PHẠM TRỌNG BẰNG"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A4K19"
+           data-id="112255001"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">PHẠM TRỌNG BẰNG</div>
+              <div class="member-sub">ID: 112255001 &bull; A4K19</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="members/nguyen-ba-thong.html" class="member-card "
+           data-name="NGUYỄN BÁ THÔNG"
+           data-role="ĐỘI THI ĐẤU"
+           data-class="A2K18"
+           data-id="Đang cập nhật"
+           data-team="phan-cung">
+          <div>
+            
+            <div class="member-meta">
+              <div class="member-name">NGUYỄN BÁ THÔNG</div>
+              <div class="member-sub">ID: — &bull; A2K18</div>
+            </div>
+            <div class="role-badge badge-sky">ĐỘI THI ĐẤU</div>
+          </div>
+          <div class="card-footer-link">Xem hồ sơ chi tiết <i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+      <p class="empty-filter-msg" style="display:none; text-align:center; padding:30px; color:var(--text-sub);">
+        Không tìm thấy thành viên phù hợp với bộ lọc hiện tại.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- THÔNG TIN CHUNG CLB -->
+<h2 class="section-title" id="club-info">Thông tin CLB</h2>
+<section class="container">
+  <div class="club-info-box">
+    <h3>Ban cố vấn &amp; Điều hành RMA CLUB</h3>
+    <div class="club-info-grid">
+      <div class="club-info-item">
+        <strong>Cố vấn chuyên môn</strong>
+        Thầy Lê Quang Nhân
+      </div>
+      <div class="club-info-item">
+        <strong>Chủ nhiệm CLB (2026–2027)</strong>
+        <a href="members/tran-tuan-kiet.html" style="color:var(--blue-btn); font-weight:700;">Trần Tuấn Kiệt (A6K20)</a>
+      </div>
+      <div class="club-info-item">
+        <strong>Quy mô &amp; Thành lập</strong>
+        46 hồ sơ thành viên &bull; Thành lập năm 2024
+      </div>
+      <div class="club-info-item">
+        <strong>Liên hệ CNCLB</strong>
+        ttuankiet760@gmail.com / 0976769044 (Zalo)
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <h3>RMA CLUB - THPT Thống Linh</h3>
+    <p>
+      Câu lạc bộ Robot &amp; Toán học Ứng dụng - nơi học sinh nuôi dưỡng đam mê khoa học, 
+      lập trình và sáng tạo.
+    </p>
+    <div class="social">
+      <a href="https://www.facebook.com/profile.php?id=61581827856845&locale=vi_VN" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="https://tlclass.github.io/RMA.Club.ThongLinh/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+    </div>
+    <small>Được tạo bởi RMA CLUB - THPT Thống Linh.</small>
+  </div>
+</footer>
+
+<div class="chat-bubble" id="chatBubble" aria-label="Liên hệ qua messenger" title="Nhắn tin cho RMA CLUB">
+  <i class="fas fa-comment-dots"></i>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
