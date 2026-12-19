@@ -6,6 +6,19 @@
   <title>LÊ HỮU ÂN - Thành viên RMA CLUB</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
   <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .profile-avatar-lg {
+      overflow: hidden;
+      padding: 0;
+    }
+    .profile-avatar-lg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+  </style>
 </head>
 <body>
 
@@ -36,7 +49,9 @@
   <aside class="profile-sidebar">
     <div class="profile-cover"></div>
     <div class="profile-avatar-wrap">
-      <div class="profile-avatar-lg avatar-emerald">LHA</div>
+      <div class="profile-avatar-lg avatar-emerald">
+        <img src="../images/le-huu-an.jpg" alt="LÊ HỮU ÂN" onerror="this.parentElement.innerHTML='LHA'">
+      </div>
       <h1 class="profile-name">LÊ HỮU ÂN</h1>
       <div class="profile-id-class">Mã TV: <strong>100101006</strong> &bull; Lớp/Khóa: <strong>A1K21</strong></div>
       <div class="role-badge badge-green">Thành viên Lập trình (2026–2027)</div>
